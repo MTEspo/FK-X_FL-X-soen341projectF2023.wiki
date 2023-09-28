@@ -4,5 +4,5 @@ Welcome to our Sprint Documentation Wiki! This space is dedicated to organizing 
 
 - [ ] [User Stories Backlog](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint1-User-Stories-Backlog)
 - [ ] Task Breakdown
-- [ ] [Meeting Minutes](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint1-Meeting-Minutes)
+- [ ] [Meeting Minutes & Logs](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X---FL%E2%80%90X_Sprint1_01_26.09.2023)
 - [ ] [Plans for Sprint 2](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint1-Plans-for-Sprint-2)
