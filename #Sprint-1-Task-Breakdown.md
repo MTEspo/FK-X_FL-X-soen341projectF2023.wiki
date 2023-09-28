@@ -25,3 +25,10 @@ Role: Mario Thomas Esposito
 * On the user interface for brokers, create accept, reschedule and decline buttons for whichever option is needed
 
 
+# User story 4: System Administrator's Broker Management
+Role: Younes Bouhaba
+## Using java (spring), react and SQL
+* Create a special interface for system administrators to have full control over all brokers on the platform
+* Using SQL, provide a list of all the registered brokers using the website
+* Using react, create CRUD (Create, read, update, and delete) buttons to alter or add broker profiles
+* Using java (spring), create confirmation and error messages for each option
