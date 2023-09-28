@@ -2,10 +2,10 @@
 Role: Syed Ayaan Jilani
 ## Creating a user interface using React and SQL and include
 * A search bar
-* Different filter options such as location, price range, number of bedrooms, and amenities.
-* Make sure the search bar results are connected with the database that holds all the results of the possible properties.
-* Display images, price, location and description of the property.
-* Make it possible to click on a property to view all the details.
+* Different filter options such as location, price range, number of bedrooms, and amenities
+* Make sure the search bar results are connected with the database that holds all the results of the possible properties
+* Display images, price, location and description of the property
+* Make it possible to click on a property to view all the details
 
 # User story 2: Broker's Offer Submission
 Role: Jonathan Dannessa
@@ -15,5 +15,13 @@ Role: Jonathan Dannessa
 * Make buying a property only possible as a broker
 * Make sure there is a confirmation page for the offer submission
 * Provide frequent updates about the offer
+
+# User story 3: Property Renter's Visit Request
+Role: Mario Thomas Esposito
+## Using java (spring), SQL and react
+* On a property's page, create a visit button tied to a request to visit the property
+* Using react, once a visit is requested, allow the user to select a date and time of the visit and a question box for any further questions they have
+* The broker should receive the request along with the user getting confirmation for the visit
+* On the user interface for brokers, create accept, reschedule and decline buttons for whichever option is needed
 
 
