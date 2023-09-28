@@ -6,3 +6,14 @@ Role: Syed Ayaan Jilani
 * Make sure the search bar results are connected with the database that holds all the results of the possible properties.
 * Display images, price, location and description of the property.
 * Make it possible to click on a property to view all the details.
+
+# User story 2: Broker's Offer Submission
+Role: Jonathan Dannessa
+## Using react, java (spring) and SQL
+* Make it possible for a broker purchase a property for a client by getting the price from the database and executing a purchase method.
+* Make a login button on the interface and make it possible to log in as a client or a broker
+* Make buying a property only possible as a broker
+* Make sure there is a confirmation page for the offer submission
+* Provide frequent updates about the offer
+
+
