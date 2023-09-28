@@ -1,6 +1,3 @@
-
-## Goals for Next Sprint
-
 ### Frontend Development
 - [ ] Start coding the user interface for the web application.
 - [ ] Begin work on the home screen.
