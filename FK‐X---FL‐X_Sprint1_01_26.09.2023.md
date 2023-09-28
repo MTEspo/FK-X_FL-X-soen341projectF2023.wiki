@@ -6,4 +6,5 @@
 | Syed Ayaan Jilani (40209519) | Worked on user stories and task breakdown  | 2.5 | Start front-end development and coordinate with back-end developers  |
 | Younes Bouhaba (40205816) | Plan for the next sprint and meeting documents | 1.5 | Investigate and explore changing requirements and new features and assisting developers  |
 
-Total Meeting Time: 3 Hours
+**Total Meeting Time: 3 Hours**
+
