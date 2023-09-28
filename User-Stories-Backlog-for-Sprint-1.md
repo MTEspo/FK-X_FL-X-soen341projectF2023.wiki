@@ -1,4 +1,4 @@
-##User Story 1: Homebuyer's Property Search
+# User Story 1: Homebuyer's Property Search
 Title: Search for a Dream Home
 As a homebuyer, I want to search for properties based on specific criteria so that I can find my ideal home easily.
 Acceptance Criteria:
@@ -7,7 +7,7 @@ Acceptance Criteria:
 •	Each property listing should display essential details, including images, price, location, and a brief description.
 •	I can click on a property to view more detailed information.
 
-User Story 2: Broker's Offer Submission
+# User Story 2: Broker's Offer Submission
 Title: Submit an Offer for a Property
 As a broker, I want to be able to submit purchase offers for properties on behalf of my clients so that I can assist them in buying their dream home.
 Acceptance Criteria:
@@ -16,7 +16,7 @@ Acceptance Criteria:
 •	Once submitted, I should receive confirmation of the offer submission.
 •	The status of the offer should be tracked, and I should be notified of any updates.
 
-User Story 3: Property Renter's Visit Request
+# User Story 3: Property Renter's Visit Request
 Title: Request a Property Viewing
 As a property renter, I want to request a visit to a property I'm interested in renting so that I can evaluate it in person.
 Acceptance Criteria:
@@ -25,7 +25,7 @@ Acceptance Criteria:
 •	After submitting the request, I should receive confirmation, and the broker should be notified.
 •	The broker should have the ability to accept, reschedule, or decline the visit request.
 
-User Story 4: System Administrator's Broker Management
+# User Story 4: System Administrator's Broker Management
 Title: Manage Brokers
 As a system administrator, I want to have full control over the list of brokers using the platform so that I can maintain the integrity of our real estate network.
 Acceptance Criteria:
