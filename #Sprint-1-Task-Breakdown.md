@@ -46,20 +46,19 @@
 1. ### Integrate Frontend with Property Search API (All Team Members - Integration):
    The team will collaborate to connect the frontend property search interface with the backend search code and manage data interactions with the PostgreSQL database to deliver accurate property search results.
 
-User Story 4: Broker Registration and Management
+## User Story 4: Broker Registration and Management
 
-Create Broker Registration Form (Younes Bouhaba - Frontend):
+1. ### Create Broker Registration Form (Younes Bouhaba - Frontend):
+   Younes will design a user-friendly registration form using React for brokers to sign up.
 
-Younes will design a user-friendly registration form using React for brokers to sign up.
-Implement Backend for Broker Registration (Jonathan D'Annessa - Backend):
+1. ### Implement Backend for Broker Registration (Jonathan D'Annessa - Backend):
+   Jonathan will create the Java and Spring backend logic for processing broker registrations, including interactions with the PostgreSQL database, and storing their information securely.
 
-Jonathan will create the Java and Spring backend logic for processing broker registrations, including interactions with the PostgreSQL database, and storing their information securely.
-List of Registered Brokers Interface (Syed Ayaan Jilani - Frontend):
+1. ### List of Registered Brokers Interface (Syed Ayaan Jilani - Frontend):
+   Ayaan will develop an interface in React to display a list of registered brokers for administrators.
 
-Ayaan will develop an interface in React to display a list of registered brokers for administrators.
-Deactivate/Remove Broker Accounts (Mario Thomas Esposito - Backend):
+1. ### Deactivate/Remove Broker Accounts (Mario Thomas Esposito - Backend):
+   Mario will work on the backend, including interactions with the PostgreSQL database, to implement the functionality to deactivate or remove broker accounts as needed.
 
-Mario will work on the backend, including interactions with the PostgreSQL database, to implement the functionality to deactivate or remove broker accounts as needed.
-Integrate Form with Backend for Broker Registration (Younes Bouhaba, Jonathan D'Annessa - Integration):
-
-Younes and Jonathan will collaborate to connect the frontend broker registration form with the backend registration processing, including interactions with the PostgreSQL database, for a seamless registration process.
+1. ### Integrate Form with Backend for Broker Registration (Younes Bouhaba, Jonathan D'Annessa - Integration):
+   Younes and Jonathan will collaborate to connect the frontend broker registration form with the backend registration processing, including interactions with the PostgreSQL database, for a seamless registration process.
