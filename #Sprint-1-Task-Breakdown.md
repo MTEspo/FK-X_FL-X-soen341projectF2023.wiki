@@ -1,34 +1,65 @@
-# User story 1: Homebuyer's Property Search
-Role: Syed Ayaan Jilani
-## Creating a user interface using React and SQL and include
-* A search bar
-* Different filter options such as location, price range, number of bedrooms, and amenities
-* Make sure the search bar results are connected with the database that holds all the results of the possible properties
-* Display images, price, location and description of the property
-* Make it possible to click on a property to view all the details
+## Task Breakdown for User Story 1: Property and Broker Management
 
-# User story 2: Broker's Offer Submission
-Role: Jonathan Dannessa
-## Using react, java (spring) and SQL
-* Make it possible for a broker purchase a property for a client by getting the price from the database and executing a purchase method.
-* Make a login button on the interface and make it possible to log in as a client or a broker
-* Make buying a property only possible as a broker
-* Make sure there is a confirmation page for the offer submission
-* Provide frequent updates about the offer
+* ### Create Property CRUD Interface (Syed Ayaan Jilani - Frontend):
+  Ayaan will develop a user interface using React to allow administrators to interact with property listings and render them on the screen.
 
-# User story 3: Property Renter's Visit Request
-Role: Mario Thomas Esposito
-## Using java (spring), SQL and react
-* On a property's page, create a visit button tied to a request to visit the property
-* Using react, once a visit is requested, allow the user to select a date and time of the visit and a question box for any further questions they have
-* The broker should receive the request along with the user getting confirmation for the visit
-* On the user interface for brokers, create accept, reschedule and decline buttons for whichever option is needed
+* ### Create Broker CRUD Interface (Younes Bouhaba - Frontend):
+  Younes will design a user interface using React for managing broker profiles, enabling administrators to view and modify broker data.
 
+* ### Implement Backend for Property CRUD (Jonathan D'Annessa - Backend):
+  Jonathan will work on the backend using Java and Spring to set up the logic for creating, updating, and deleting property listings, and interact with the PostgreSQL database for data storage.
 
-# User story 4: System Administrator's Broker Management
-Role: Younes Bouhaba
-## Using java (spring), react and SQL
-* Create a special interface for system administrators to have full control over all brokers on the platform
-* Using SQL, provide a list of all the registered brokers using the website
-* Using react, create CRUD (Create, read, update, and delete) buttons to alter or add broker profiles
-* Using java (spring), create confirmation and error messages for each option
+* ### Implement Backend for Broker CRUD (Mario Thomas Esposito - Backend):
+  Mario will develop the backend using Java and Spring to handle broker-related CRUD operations, ensuring data integrity and security, including interactions with the PostgreSQL database.
+
+Connect Frontend Interfaces to Backend (All Team Members - Integration):
+The team will collaborate to integrate the frontend interfaces with the backend, including interactions with the PostgreSQL database, to achieve seamless property and broker management functionality.
+
+User Story 2: Request a Property Viewing
+
+Add "Request a Viewing" Button on Property Details Page (Syed Ayaan Jilani - Frontend):
+
+Ayaan will include a button in the property details page using React to initiate viewing requests.
+Create Viewing Request Form (Younes Bouhaba - Frontend):
+
+Younes will design a user-friendly form in React for users to submit their viewing requests.
+Implement Backend for Handling Viewing Requests (Jonathan D'Annessa - Backend):
+
+Jonathan will create the backend logic in Java and Spring to handle viewing requests, storing them in the PostgreSQL database and managing data interactions.
+Notifications for Brokers and Property Owners (Mario Thomas Esposito - Backend):
+
+Mario will ensure that when viewing requests are made, relevant parties (brokers and property owners) receive notifications, possibly via email, and manage email integration.
+Integrate Form with Backend for Viewing Requests (All Team Members - Integration):
+
+The team will work together to connect the frontend viewing request form with the backend processing and data interactions with the PostgreSQL database to ensure the entire request process functions smoothly.
+User Story 3: Property Search
+
+Design Property Search Interface (Younes Bouhaba - Frontend):
+
+Younes will create an appealing user interface for property searching using HTML and CSS.
+Implement Property Filtering on Frontend (Syed Ayaan Jilani - Frontend):
+
+Ayaan will implement the React frontend to allow users to filter property listings based on location, price, bedrooms, and amenities.
+Create Property Search API (Jonathan D'Annessa - Backend):
+
+Jonathan will develop the Java and Spring backend, including interactions with the PostgreSQL database, to handle property search queries and return relevant results.
+Integrate Frontend with Property Search API (All Team Members - Integration):
+
+The team will collaborate to connect the frontend property search interface with the backend search API and manage data interactions with the PostgreSQL database to deliver accurate property search results.
+User Story 4: Broker Registration and Management
+
+Create Broker Registration Form (Younes Bouhaba - Frontend):
+
+Younes will design a user-friendly registration form using React for brokers to sign up.
+Implement Backend for Broker Registration (Jonathan D'Annessa - Backend):
+
+Jonathan will create the Java and Spring backend logic for processing broker registrations, including interactions with the PostgreSQL database, and storing their information securely.
+List of Registered Brokers Interface (Syed Ayaan Jilani - Frontend):
+
+Ayaan will develop an interface in React to display a list of registered brokers for administrators.
+Deactivate/Remove Broker Accounts (Mario Thomas Esposito - Backend):
+
+Mario will work on the backend, including interactions with the PostgreSQL database, to implement the functionality to deactivate or remove broker accounts as needed.
+Integrate Form with Backend for Broker Registration (Younes Bouhaba, Jonathan D'Annessa - Integration):
+
+Younes and Jonathan will collaborate to connect the frontend broker registration form with the backend registration processing, including interactions with the PostgreSQL database, for a seamless registration process.
