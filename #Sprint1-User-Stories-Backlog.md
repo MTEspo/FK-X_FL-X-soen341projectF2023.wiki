@@ -1,34 +1,41 @@
-# User Story 1: Homebuyer's Property Search
-## Title: Search for a Dream Home
-As a homebuyer, I want to search for properties based on specific criteria so that I can find my ideal home easily.
-## Acceptance Criteria:
-- [ ] On the homepage, there should be a search bar with options to filter properties by location, price range, number of bedrooms, and amenities.
-- [ ] After selecting search criteria, I should see a list of properties that match my preferences.
-- [ ] Each property listing should display essential details, including images, price, location, and a brief description.
-- [ ] I can click on a property to view more detailed information.
+## User Story 1: Property CRUD Operations
 
-# User Story 2: Broker's Offer Submission
-## Title: Submit an Offer for a Property
-As a broker, I want to be able to submit purchase offers for properties on behalf of my clients so that I can assist them in buying their dream home.
-## Acceptance Criteria:
-- [ ] When logged in as a broker, I should see an option to submit an offer for a property.
-- [ ] I can select a property from the listings and submit an offer, specifying the proposed price and any additional terms.
-- [ ] Once submitted, I should receive confirmation of the offer submission.
-- [ ] The status of the offer should be tracked, and I should be notified of any updates.
+**As a System Administrator,** I want to be able to perform CRUD (Create, Read, Update, Delete) operations on property listings and brokers, so I can manage and maintain the property database and broker network associated with the platform.
 
-# User Story 3: Property Renter's Visit Request
-## Title: Request a Property Viewing
-As a property renter, I want to request a visit to a property I'm interested in renting so that I can evaluate it in person.
-## Acceptance Criteria:
-- [ ] When viewing a property listing, I should see an option to request a visit.
-- [ ] I can select a date and time for the visit and provide any additional comments or questions.
-- [ ] After submitting the request, I should receive confirmation, and the broker should be notified.
-- [ ] The broker should have the ability to accept, reschedule, or decline the visit request.
+### Acceptance Criteria:
 
-# User Story 4: System Administrator's Broker Management
-## Title: Manage Brokers
-As a system administrator, I want to have full control over the list of brokers using the platform so that I can maintain the integrity of our real estate network.
-## Acceptance Criteria:
-- [ ] In the admin dashboard, I should be able to view a list of all registered brokers.
-- [ ] I can perform CRUD (Create, Read, Update, Delete) operations on broker profiles, including adding new brokers, updating their information, and removing inactive brokers.
-- [ ] The system should provide confirmation and error messages for each operation.
+* Administrators should have access to a dashboard for managing property listings and brokers.
+* They should be able to create new property listings and brokers, providing relevant details.
+* Administrators should be able to view lists of existing property listings and registered brokers.
+* They should be able to edit the details of property listings and brokers.
+* They should be able to delete property listings and deactivate or remove broker accounts if necessary.
+
+## User Story 2: Request a Property Viewing
+
+**As a Homebuyer,** I want to be able to request a property viewing appointment for a listing I'm interested in, so I can physically inspect the property before making a decision.
+
+### Acceptance Criteria:
+
+* Users should see a "Request a Viewing" option on the property details page.
+* When requesting a viewing, users should be able to select a preferred date and time.
+* Brokers and property owners should receive notification of the viewing request and be able to accept or propose an alternative time.
+
+## User Story 3: Property Search
+
+**As a Homebuyer,** I want to search for properties based on location, price range, the number of bedrooms, and available amenities, so I can find listings that match my preferences.
+
+### Acceptance Criteria:
+
+* Users should be able to filter property listings by location, price range, bedrooms, and amenities.
+* Search results should be displayed in a user-friendly manner, showing essential property details.
+
+## User Story 4: Broker Registration and Management
+
+**As a System Administrator,** I want to be able to register and manage brokers, including performing CRUD operations on their profiles, so I can maintain the broker network associated with the platform.
+
+### Acceptance Criteria:
+
+Administrators should have the ability to register new brokers, including contact information and credentials.
+They should be able to view a list of all registered brokers.
+Administrators should be able to update the details of a broker's profile.
+They should have the ability to deactivate or remove broker accounts when necessary.
