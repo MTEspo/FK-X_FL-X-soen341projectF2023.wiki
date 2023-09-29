@@ -1,12 +1,31 @@
-# Frontend Development
-- [ ] Start coding the user interface for the web application.
-- [ ] Begin work on the home screen.
-- [ ] Determine the overall layout of the web application.
+| Issue # | User Story/Task Title | Story Points | Due Date | Associated Tasks/Task Description | Priority | Risk | Responsible |
+|---------|-----------------------|--------------|----------|-----------------------------------|----------|------|-------------|
+| #1      | User Story 1: Property and Broker Management | - | - | - | High | High | - |
+| #2      | Task 1: Create Property CRUD Interface (Syed Ayaan Jilani - Frontend) | 5 | 2023-10-10 | 
+   - Develop a user interface in React for property CRUD operations.
+   - Add property listing rendering.
+| Medium | Medium | Syed Ayaan Jilani |
+| #3      | Task 2: Create Broker CRUD Interface (Younes Bouhaba - Frontend) | 5 | 2023-10-10 | 
+   - Design a user interface in React for broker CRUD operations.
+   - Implement broker data modification.
+| Medium | Medium | Younes Bouhaba |
+| #4      | Task 3: Implement Backend for Property CRUD (Jonathan D'Annessa - Backend) | 8 | 2023-10-15 | 
+   - Develop the backend logic in Java and Spring for property CRUD operations.
+   - Integrate with PostgreSQL for data storage.
+| High | High | Jonathan D'Annessa |
+| #5      | Task 4: Implement Backend for Broker CRUD (Mario Thomas Esposito - Backend) | 8 | 2023-10-15 | 
+   - Develop the backend logic in Java and Spring for broker CRUD operations.
+   - Ensure data integrity and security with PostgreSQL interactions.
+| High | High | Mario Thomas Esposito |
+| #6      | Task 5: Connect Frontend Interfaces to Backend (All Team Members - Integration) | 6 | 2023-10-20 | 
+   - Collaborate to integrate the frontend interfaces with the backend for property and broker management.
+| High | High | All Team Members |
+| #7      | User Story 3: Property Search | - | - | - | High | High | - |
+| #8      | Task 1: Design Property Search Interface (Younes Bouhaba - Frontend) | 5 | 2023-10-10 | 
+   - Create an appealing user interface for property searching using React and CSS.
+| Medium | Medium | Younes Bouhaba |
+| #9      | Task 3: Implement Property Filtering on Frontend (Syed Ayaan Jilani - Frontend) | 5 | 2023-10-10 | 
+   - Implement property filtering options in the React frontend.
+| Medium | Medium | Syed Ayaan Jilani |
 
-# Backend Development
-- [ ] Set up an H2 database.
-- [ ] Create the first entity in the database.
-- [ ] Begin coding HTTP requests for backend functionality.
 
-# User Stories
-- [ ] Look into more user stories for future sprint planning.
