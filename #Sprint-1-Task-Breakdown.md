@@ -35,7 +35,7 @@
 ## Task Breakdown for User Story 3: Property Search
 
 1. ### Design Property Search Interface (Younes Bouhaba - Frontend):
-   Younes will create an appealing user interface for property searching using HTML and CSS.
+   Younes will create an appealing user interface for property searching using React and CSS.
 
 1. ### Implement Property Filtering on Frontend (Syed Ayaan Jilani - Frontend):
    Ayaan will implement the React frontend to allow users to filter property listings based on location, price, bedrooms, and amenities.
