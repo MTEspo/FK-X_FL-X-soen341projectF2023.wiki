@@ -60,5 +60,5 @@
 1. ### Deactivate/Remove Broker Accounts (Mario Thomas Esposito - Backend):
    Mario will work on the backend, including interactions with the PostgreSQL database, to implement the functionality to deactivate or remove broker accounts as needed.
 
-1. ### Integrate Form with Backend for Broker Registration (Younes Bouhaba, Jonathan D'Annessa - Integration):
+1. ### Integrate Form with Backend for Broker Registration (All Team Members - Integration):
    Younes and Jonathan will collaborate to connect the frontend broker registration form with the backend registration processing, including interactions with the PostgreSQL database, for a seamless registration process.
