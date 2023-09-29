@@ -35,16 +35,16 @@
 ## Task Breakdown for User Story 3: Property Search
 
 1. ### Design Property Search Interface (Younes Bouhaba - Frontend):
- Younes will create an appealing user interface for property searching using HTML and CSS.
+   Younes will create an appealing user interface for property searching using HTML and CSS.
 
 1. ### Implement Property Filtering on Frontend (Syed Ayaan Jilani - Frontend):
- Ayaan will implement the React frontend to allow users to filter property listings based on location, price, bedrooms, and amenities.
+   Ayaan will implement the React frontend to allow users to filter property listings based on location, price, bedrooms, and amenities.
 
 1. ### Create Property Search backend (Jonathan D'Annessa - Backend):
- Jonathan will develop the Java and Spring backend, including interactions with the PostgreSQL database, to handle property search queries and return relevant results.
+   Jonathan will develop the Java and Spring backend, including interactions with the PostgreSQL database, to handle property search queries and return relevant results.
 
 1. ### Integrate Frontend with Property Search API (All Team Members - Integration):
- The team will collaborate to connect the frontend property search interface with the backend search code and manage data interactions with the PostgreSQL database to deliver accurate property search results.
+   The team will collaborate to connect the frontend property search interface with the backend search code and manage data interactions with the PostgreSQL database to deliver accurate property search results.
 
 User Story 4: Broker Registration and Management
 
