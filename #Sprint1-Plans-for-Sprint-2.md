@@ -1,8 +1,7 @@
 | Task | Story Points | Due Date | Associated Tasks/Task Description | Priority | Risk | Responsible |
 |------|--------------|----------|-----------------------------------|----------|------|-------------|
 | User Story 1: Property and Broker Management | - | - | - | High | High | - |
-| Task 1: Create Property CRUD Interface (Syed Ayaan Jilani - Frontend) | 5 | 2023-10-10 | - Develop a user interface in React for property CRUD operations.
-- Add property listing rendering. | Medium | Medium | Syed Ayaan Jilani |
+| Task 1: Create Property CRUD Interface (Syed Ayaan Jilani - Frontend) | 5 | 2023-10-10 | - Develop a user interface in React for property CRUD operations. - Add property listing rendering. | Medium | Medium | Syed Ayaan Jilani |
 | Task 2: Create Broker CRUD Interface (Younes Bouhaba - Frontend) | 5 | 2023-10-10 | - Design a user interface in React for broker CRUD operations.
 - Implement broker data modification. | Medium | Medium | Younes Bouhaba |
 | Task 3: Implement Backend for Property CRUD (Jonathan D'Annessa - Backend) | 8 | 2023-10-15 | - Develop the backend logic in Java and Spring for property CRUD operations.
