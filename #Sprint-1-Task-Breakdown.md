@@ -1,16 +1,16 @@
 ## Task Breakdown for User Story 1: Property and Broker Management
 
-* ### Create Property CRUD Interface (Syed Ayaan Jilani - Frontend):
+1. ### Create Property CRUD Interface (Syed Ayaan Jilani - Frontend):
   Ayaan will develop a user interface using React to allow administrators to interact with property listings and render them on the screen.
 
-* ### Create Broker CRUD Interface (Younes Bouhaba - Frontend):
-  Younes will design a user interface using React for managing broker profiles, enabling administrators to view and modify broker data.
+2. ### Create Broker CRUD Interface (Younes Bouhaba - Frontend):
+   Younes will design a user interface using React for managing broker profiles, enabling administrators to view and modify broker data.
 
-* ### Implement Backend for Property CRUD (Jonathan D'Annessa - Backend):
-  Jonathan will work on the backend using Java and Spring to set up the logic for creating, updating, and deleting property listings, and interact with the PostgreSQL database for data storage.
+3. ### Implement Backend for Property CRUD (Jonathan D'Annessa - Backend):
+   Jonathan will work on the backend using Java and Spring to set up the logic for creating, updating, and deleting property listings, and interact with the PostgreSQL database for data storage.
 
-* ### Implement Backend for Broker CRUD (Mario Thomas Esposito - Backend):
-  Mario will develop the backend using Java and Spring to handle broker-related CRUD operations, ensuring data integrity and security, including interactions with the PostgreSQL database.
+4. ### Implement Backend for Broker CRUD (Mario Thomas Esposito - Backend):
+   Mario will develop the backend using Java and Spring to handle broker-related CRUD operations, ensuring data integrity and security, including interactions with the PostgreSQL database.
 
 Connect Frontend Interfaces to Backend (All Team Members - Integration):
 The team will collaborate to integrate the frontend interfaces with the backend, including interactions with the PostgreSQL database, to achieve seamless property and broker management functionality.
