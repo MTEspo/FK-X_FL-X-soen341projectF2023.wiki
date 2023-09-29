@@ -1,7 +1,7 @@
 ## Task Breakdown for User Story 1: Property and Broker Management
 
 1. ### Create Property CRUD Interface (Syed Ayaan Jilani - Frontend):
-  Ayaan will develop a user interface using React to allow administrators to interact with property listings and render them on the screen.
+   Ayaan will develop a user interface using React to allow administrators to interact with property listings and render them on the screen.
 
 2. ### Create Broker CRUD Interface (Younes Bouhaba - Frontend):
    Younes will design a user interface using React for managing broker profiles, enabling administrators to view and modify broker data.
@@ -12,26 +12,26 @@
 4. ### Implement Backend for Broker CRUD (Mario Thomas Esposito - Backend):
    Mario will develop the backend using Java and Spring to handle broker-related CRUD operations, ensuring data integrity and security, including interactions with the PostgreSQL database.
 
-Connect Frontend Interfaces to Backend (All Team Members - Integration):
-The team will collaborate to integrate the frontend interfaces with the backend, including interactions with the PostgreSQL database, to achieve seamless property and broker management functionality.
+5. ### Connect Frontend Interfaces to Backend (All Team Members - Integration):
+   The team will collaborate to integrate the frontend interfaces with the backend, including interactions with the PostgreSQL database, to achieve seamless property and broker management functionality.
 
-User Story 2: Request a Property Viewing
+## User Story 2: Request a Property Viewing
 
-Add "Request a Viewing" Button on Property Details Page (Syed Ayaan Jilani - Frontend):
+1. Add "Request a Viewing" Button on Property Details Page (Syed Ayaan Jilani - Frontend):
+   Ayaan will include a button in the property details page using React to initiate viewing requests.
 
-Ayaan will include a button in the property details page using React to initiate viewing requests.
-Create Viewing Request Form (Younes Bouhaba - Frontend):
+1. Create Viewing Request Form (Younes Bouhaba - Frontend):
+   Younes will design a user-friendly form in React for users to submit their viewing requests.
 
-Younes will design a user-friendly form in React for users to submit their viewing requests.
-Implement Backend for Handling Viewing Requests (Jonathan D'Annessa - Backend):
+1. Implement Backend for Handling Viewing Requests (Jonathan D'Annessa - Backend):
+   Jonathan will create the backend logic in Java and Spring to handle viewing requests, storing them in the PostgreSQL database and managing data interactions.
 
-Jonathan will create the backend logic in Java and Spring to handle viewing requests, storing them in the PostgreSQL database and managing data interactions.
-Notifications for Brokers and Property Owners (Mario Thomas Esposito - Backend):
+1. Notifications for Brokers and Property Owners (Mario Thomas Esposito - Backend):
+   Mario will ensure that when viewing requests are made, relevant parties (brokers and property owners) receive notifications, possibly via email, and manage email integration.
 
-Mario will ensure that when viewing requests are made, relevant parties (brokers and property owners) receive notifications, possibly via email, and manage email integration.
-Integrate Form with Backend for Viewing Requests (All Team Members - Integration):
+1. Integrate Form with Backend for Viewing Requests (All Team Members - Integration):
+   The team will work together to connect the frontend viewing request form with the backend processing and data interactions with the PostgreSQL database to ensure the entire request process functions smoothly.
 
-The team will work together to connect the frontend viewing request form with the backend processing and data interactions with the PostgreSQL database to ensure the entire request process functions smoothly.
 User Story 3: Property Search
 
 Design Property Search Interface (Younes Bouhaba - Frontend):
