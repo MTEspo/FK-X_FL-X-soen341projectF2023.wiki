@@ -13,3 +13,11 @@ Welcome to our Sprint Documentation Wiki! This space is dedicated to organizing 
 - [ ] [Meeting 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint2_03_20.10.2023)
 - [ ] [Contribution Log](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-Contribution-Logs)
 - [ ] [Plan for Sprint 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-Plan-for-Sprint-3)
+
+## Sprint 3
+- [ ] [User Stories Backlog](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-User-Stories-Backlog)
+- [ ] [Meeting 1](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint2_01_6.10.2023)
+- [ ] [Meeting 2](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint2_02_13.10.2023)
+- [ ] [Meeting 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint2_03_20.10.2023)
+- [ ] [Contribution Log](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-Contribution-Logs)
+- [ ] [Plan for Sprint 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-Plan-for-Sprint-3)
