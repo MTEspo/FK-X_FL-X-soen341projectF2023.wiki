@@ -6,4 +6,4 @@
 | Syed Ayaan Jilani (40209519) | Created frontend React app and setup CI pipeline | 42 | Integrate frontend with backend |
 | Younes Bouhaba (40205816) | Plan for the next sprint and meeting documents while assisting frontend development | 35 | Investigate and explore changing requirements and new features and assisting developers  |
 
-For detailed task breakdown and contribution log check Issues 
+For detailed task breakdown and contribution log, check [Issues](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/issues) 
