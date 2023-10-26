@@ -25,4 +25,4 @@
 
 ## Next Week's Agenda
 
-- **Next Meeting:** 10 November 2023 / 12:00 PM / Discord
+- N\A
