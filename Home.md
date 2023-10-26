@@ -8,7 +8,7 @@ Welcome to our Sprint Documentation Wiki! This space is dedicated to organizing 
 - [ ] [Plans for Sprint 2](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint1-Plans-for-Sprint-2)
 
 ## Sprint 2
-- [ ] [User Acceptance Tests for Sprint 1](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-User-Acceptance-Tests)
+- [ ] [User Acceptance Tests](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-User-Acceptance-Tests)
 - [ ] [User Stories Backlog](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-User-Stories-Backlog)
 - [ ] [Task Breakdown](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint-2-Task-Breakdown)
 - [ ] [Meeting 1](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint2_01_6.10.2023)
