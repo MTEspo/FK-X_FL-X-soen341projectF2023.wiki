@@ -1,6 +1,6 @@
-### UAT Case 1: Creating a New Property Listing
+## AT User Story 1: Creating a New Property Listing
 
-* Test Description: Verify the ability to create a new property listing.
+### Test Description: Verify the ability to create a new property listing.
 * Test Steps:
 * Log in as a System Administrator.
 * Access the dashboard for managing property listings and brokers.
@@ -10,9 +10,9 @@
 * Verify that the new property listing is added to the database.
 * Expected Result: The system should successfully create a new property listing with the provided details.
 
-### UAT Case 2: Editing an Existing Broker Account
+## AT User Story 1: Editing an Existing Broker Account
 
-* Test Description: Verify the ability to edit the details of an existing broker account.
+### Test Description: Verify the ability to edit the details of an existing broker account.
 * Test Steps:
 * Log in as a System Administrator.
 * Access the dashboard for managing property listings and brokers.
