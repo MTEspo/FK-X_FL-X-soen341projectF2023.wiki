@@ -33,7 +33,6 @@ Test Steps:
 * Select a preferred date and time for the viewing.
 * Submit the viewing request.
 * Verify that a confirmation message is displayed.
-* Expected Result: The system should successfully allow Homebuyers to request a property viewing with their preferred date and time.
 
 ## AT User Story 2: Accepting/Proposing a Viewing Time as a Broker/Property Owner
 
