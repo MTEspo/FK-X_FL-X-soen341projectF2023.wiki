@@ -1,7 +1,7 @@
 ## AT User Story 1: Creating a New Property Listing
 
 ### Test Description: Verify the ability to create a new property listing.
-* Test Steps:
+Test Steps:
 * Log in as a System Administrator.
 * Access the dashboard for managing property listings and brokers.
 * Select the option to "Create New Property Listing."
@@ -13,7 +13,7 @@
 ## AT User Story 1: Editing an Existing Broker Account
 
 ### Test Description: Verify the ability to edit the details of an existing broker account.
-* Test Steps:
+Test Steps:
 * Log in as a System Administrator.
 * Access the dashboard for managing property listings and brokers.
 * Select the option to "View Registered Brokers."
