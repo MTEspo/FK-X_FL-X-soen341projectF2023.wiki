@@ -1,10 +1,10 @@
 ## User Story 5: User Login and Creation
 
-**As a USER(buyer,broker,admin) ,** I want to be able to create an account and login .
+**As a USER (buyer,broker,admin) ,** I want to be able to create an account and login .
 
 ### Acceptance Criteria:
 
-* Users should be able to create an account by entering email and password
+* Users should be able to create an account by choosing user role
 * The email and passwords should be validated
 * After account creation, user should be able to login
 * Special privileged account for admin that only developers can access
