@@ -8,3 +8,4 @@ Welcome to our Sprint Documentation Wiki! This space is dedicated to organizing 
 - [ ] [Plans for Sprint 2](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint1-Plans-for-Sprint-2)
 
 ## Sprint 2
+- [ ] [User Stories Backlog](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint2-User-Stories-Backlog)
