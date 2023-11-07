@@ -102,3 +102,39 @@
 * When the user navigates to the "My Offers" section of their account,
 * Then the system should display the rejected status for the submitted offer.
 
+## AT 1, User Story 8: Viewing and Managing Offers as a Broker
+
+### Test Case 1: Accessing the Broker Offers Dashboard
+
+* Given a broker is logged into their account,
+* When the broker accesses their account dashboard or a dedicated section for managing offers,
+* Then the system should display a list of all offers submitted for the properties the broker represents.
+
+### Test Case 2: Viewing Offer Details
+
+* Given a broker is on the Broker Offers Dashboard,
+* When the broker clicks on a specific offer from the list,
+* Then the system should display detailed information about the offer, including the buyer's name, contact details, offer price, and any additional information provided by the buyer.
+
+### Test Case 3: Accepting an Offer
+
+* Given a broker is viewing the details of an offer,
+* When the broker clicks the "Accept" button to accept the offer,
+* Then the system should confirm the acceptance and update the status of the offer to "Accepted" in the broker's dashboard.
+* And the system should send an email notification to the buyer informing them that their offer has been accepted.
+
+### Test Case 4: Rejecting an Offer
+
+* Given a broker is viewing the details of an offer,
+* When the broker clicks the "Reject" button to reject the offer,
+* Then the system should confirm the rejection and update the status of the offer to "Rejected" in the broker's dashboard.
+* And the system should send an email notification to the buyer informing them that their offer has been rejected.
+
+## AT 2, User Story 8: Handling Multiple Offers
+
+### Test Case 1: Handling Multiple Offers for a Single Property
+
+* Given a broker is on the Broker Offers Dashboard,
+* When the broker has multiple offers for a single property they represent,
+* Then the system should display all offers for that property.
+* And the broker should be able to accept or reject individual offers as needed.
