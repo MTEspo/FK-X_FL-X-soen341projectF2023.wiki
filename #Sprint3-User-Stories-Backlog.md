@@ -1,6 +1,6 @@
 ## User Story 9: Calculate Monthly Mortgage Payments
 
-**As a homebuyer, ** I want to calculate the estimated monthly mortgage payment for a potential home purchase, so that I can better understand the financial commitment associated with the mortgage.
+**As a homebuyer,** I want to calculate the estimated monthly mortgage payment for a potential home purchase, so that I can better understand the financial commitment associated with the mortgage.
 
 ### Acceptance Criteria:
 
