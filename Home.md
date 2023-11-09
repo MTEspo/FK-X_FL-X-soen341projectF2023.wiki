@@ -16,7 +16,7 @@ Welcome to our Sprint Documentation Wiki! This space is dedicated to organizing 
 
 ## Sprint 3
 - [ ] [User Stories Backlog](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint3-User-Stories-Backlog)
-- [ ] [Acceptance Tests for Sprint 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint3-Acceptance-Tests-Sprint2)
+- [ ] [Acceptance Tests for Sprint 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/%23Sprint-3-Acceptance-Tests-Sprint-2)
 - [ ] [Meeting 1](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint3_01_29.10.2023)
 - [ ] [Meeting 2](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint3_02_3.11.2023)
 - [ ] [Meeting 3](https://github.com/MTEspo/FK-X_FL-X-soen341projectF2023/wiki/FK%E2%80%90X-FL%E2%80%90X_Sprint3_03_10.11.2023)
