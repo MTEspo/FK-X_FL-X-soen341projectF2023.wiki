@@ -24,7 +24,6 @@
     - Discuss the challenges faced with the current sprint tasks
 
 4. **Action Items**
-    - Explore the use of Supabase for configuring API calls
     - Continue to update and refine code as necessary
     - Ensure all CRUD functionalities are working as expected
 
