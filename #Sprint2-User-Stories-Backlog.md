@@ -26,7 +26,6 @@ As a Homebuyer, I want to be able to submit an official offer to purchase a prop
 Acceptance Criteria:
 
 * Submit an offer button should be available on the property listing page.
-* Upon submitting an offer, the broker associated should receive an email notification regarding the offer.
 * Users should be able to view the status of their submitted offers, indicating whether the offer is pending, accepted, or rejected.
 
 ## User Story 8: Manage Offers as a Broker
